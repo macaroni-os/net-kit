@@ -1,5 +1,4 @@
 #!/sbin/openrc-run
-# Copyright 1999-2018 Gentoo Foundation
 # Distributed under the terms of the GNU General Public License, v2 or later
 
 extra_started_commands="reload rotate"
@@ -18,7 +17,7 @@ depend() {
 
 start_pre() {
 	checkpath --owner dnsmasq:dnsmasq \
-		--mode 0644 \
+		--mode 0600 \
 		--file /var/lib/misc/dnsmasq.leases
 }
 
